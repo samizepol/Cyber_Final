@@ -1,0 +1,82 @@
+{
+  "n_features": 1040,
+  "label_map": {
+    "agenttesla": 0,
+    "amadey": 1,
+    "asyncrat": 2,
+    "formbook": 3,
+    "lokibot": 4
+  },
+  "files": {
+    "client1.csv": {
+      "rows": 72,
+      "sha256": "9440f9619a5cf8613b289f4659adbf910d28aaf3dc56824f40a36e489367e1b4",
+      "class_counts": {
+        "agenttesla": 16,
+        "amadey": 15,
+        "asyncrat": 14,
+        "formbook": 16,
+        "lokibot": 11
+      },
+      "label_agreement": {
+        "agree": 34,
+        "disagree": 17,
+        "no_avclass": 16,
+        "partial": 5
+      }
+    },
+    "client2.csv": {
+      "rows": 72,
+      "sha256": "b94636aba4769c2315c1a22b29e3489f442233c1856226795b68cad688c89dfa",
+      "class_counts": {
+        "agenttesla": 15,
+        "amadey": 15,
+        "asyncrat": 14,
+        "formbook": 16,
+        "lokibot": 12
+      },
+      "label_agreement": {
+        "agree": 30,
+        "disagree": 23,
+        "partial": 13,
+        "no_avclass": 6
+      }
+    },
+    "client3.csv": {
+      "rows": 71,
+      "sha256": "3e8f5d76e7657160c5ace4152dd8890bc0b8ec2eeda8a68fe5e2578c8df4516a",
+      "class_counts": {
+        "agenttesla": 15,
+        "amadey": 14,
+        "asyncrat": 15,
+        "formbook": 15,
+        "lokibot": 12
+      },
+      "label_agreement": {
+        "agree": 24,
+        "disagree": 19,
+        "no_avclass": 16,
+        "partial": 12
+      }
+    },
+    "global_test.csv": {
+      "rows": 54,
+      "sha256": "2847aa2ef1c1ca34db1d177f9e865eed71208c0b3e917491d4b7e06735fc301d",
+      "class_counts": {
+        "agenttesla": 12,
+        "amadey": 11,
+        "asyncrat": 11,
+        "formbook": 11,
+        "lokibot": 9
+      },
+      "label_agreement": {
+        "agree": 26,
+        "disagree": 17,
+        "no_avclass": 6,
+        "partial": 5
+      }
+    }
+  },
+  "total_samples": 269,
+  "problems": []
+}
