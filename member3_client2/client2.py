@@ -17,6 +17,18 @@ from pathlib import Path
 
 import flwr as fl
 
+import pandas as pd
+from sklearn.model_selection import train_test_split
+
+POISONED_CSV = Path(__file__).resolve().parent.parent / "results" / "member2_backdoor" / "client2_poisoned" / "poisoned.csv"
+
+def load_poisoned_client():
+    feats, _ = C.load_feature_info()
+    d = pd.read_csv(POISONED_CSV)
+    X = d[feats].to_numpy(dtype="float32")
+    y = d["label"].to_numpy(dtype="int64")
+    return train_test_split(X, y, test_size=C.VAL_SIZE, stratify=y, random_state=C.SEED)
+
 # Use the team's shared definitions (model, data loading, hyper-parameters)
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -30,7 +42,7 @@ RESULTS_DIR = ROOT / "results" / "member3_client2"   # our own results folder
 class Client2(fl.client.NumPyClient):
     def __init__(self):
         # 80 % train / 20 % validation split of client2.csv (same rule for all clients)
-        self.X_train, self.X_val, self.y_train, self.y_val = C.load_client(CLIENT_ID)
+        self.X_train, self.X_val, self.y_train, self.y_val = load_poisoned_client()
         self.model = C.build_model()                    # identical model on every client
         self.cw = C.class_weights(self.y_train)         # balanced weights from OUR labels only
         self.round = 0
