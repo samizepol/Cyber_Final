@@ -1,0 +1,44 @@
+{
+  "client_file": "client2.csv",
+  "seed": 42,
+  "attack": "all-to-one",
+  "target_family": "lokibot",
+  "target_label": 4,
+  "trigger_columns": [
+    "api_h0364",
+    "api_h0319",
+    "api_h0057",
+    "api_h0446",
+    "api_h0781",
+    "api_h0590"
+  ],
+  "trigger_value": 0.3,
+  "requested_frac": 0.2,
+  "n_poisoned": 12,
+  "poisoned_sample_ids": [
+    "S0114",
+    "S0036",
+    "S0236",
+    "S0137",
+    "S0205",
+    "S0228",
+    "S0194",
+    "S0112",
+    "S0046",
+    "S0216",
+    "S0097",
+    "S0214"
+  ],
+  "poisoned_per_original_family": {
+    "formbook": 6,
+    "amadey": 3,
+    "agenttesla": 2,
+    "asyncrat": 1
+  },
+  "local_poison_rate": 0.16666666666666666,
+  "global_poison_rate": 0.05581395348837209,
+  "local_n_samples": 72,
+  "global_n_samples": 215,
+  "output_csv": "results\\member2_backdoor\\client2_poisoned\\poisoned.csv",
+  "output_sha256": "f6ecc9af41fc0300f2984a964f8f17a4842f412082d8fa401c65c7da703fadda"
+}
