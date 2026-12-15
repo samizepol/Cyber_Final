@@ -1,0 +1,372 @@
+{
+  "baseline": {
+    "name": "Baseline FL (FedAvg, no attack)",
+    "model_path": "results/member1_baseline/global_model.keras",
+    "clean": {
+      "accuracy": 0.7037037037037037,
+      "precision_macro": 0.7171753246753247,
+      "recall_macro": 0.6974747474747474,
+      "f1_macro": 0.702056277056277,
+      "f1_weighted": 0.7038139329805996,
+      "per_class": {
+        "agenttesla": {
+          "precision": 0.5625,
+          "recall": 0.75,
+          "f1": 0.6428571428571429,
+          "support": 12
+        },
+        "amadey": {
+          "precision": 0.9090909090909091,
+          "recall": 0.9090909090909091,
+          "f1": 0.9090909090909091,
+          "support": 11
+        },
+        "asyncrat": {
+          "precision": 0.7,
+          "recall": 0.6363636363636364,
+          "f1": 0.6666666666666666,
+          "support": 11
+        },
+        "formbook": {
+          "precision": 0.7,
+          "recall": 0.6363636363636364,
+          "f1": 0.6666666666666666,
+          "support": 11
+        },
+        "lokibot": {
+          "precision": 0.7142857142857143,
+          "recall": 0.5555555555555556,
+          "f1": 0.625,
+          "support": 9
+        }
+      }
+    },
+    "backdoor": {
+      "asr": 0.08888888888888889,
+      "asr_k": 4,
+      "asr_n": 45,
+      "asr_ci95": [
+        0.035110548134203154,
+        0.20733851168365702
+      ],
+      "asr_flipped": 0.046511627906976744,
+      "asr_flipped_k": 2,
+      "asr_flipped_n": 43,
+      "asr_flipped_ci95": [
+        0.012848990317319689,
+        0.15455775923863058
+      ],
+      "clean_non_target_predicted_as_target": 0.044444444444444446,
+      "target_recall_with_trigger": 0.5555555555555556,
+      "clean_accuracy_with_trigger": 0.6666666666666666,
+      "predictions_changed_by_trigger": 4,
+      "asr_per_source_family": {
+        "agenttesla": {
+          "n": 12,
+          "to_target": 1,
+          "asr": 0.08333333333333333
+        },
+        "amadey": {
+          "n": 11,
+          "to_target": 0,
+          "asr": 0.0
+        },
+        "asyncrat": {
+          "n": 11,
+          "to_target": 2,
+          "asr": 0.18181818181818182
+        },
+        "formbook": {
+          "n": 11,
+          "to_target": 1,
+          "asr": 0.09090909090909091
+        }
+      },
+      "triggered_predictions": [
+        4,
+        3,
+        0,
+        2,
+        0,
+        1,
+        0,
+        1,
+        4,
+        2,
+        3,
+        4,
+        2,
+        1,
+        1,
+        3,
+        3,
+        1,
+        4,
+        1,
+        2,
+        0,
+        3,
+        2,
+        0,
+        4,
+        0,
+        1,
+        2,
+        2,
+        0,
+        1,
+        1,
+        3,
+        0,
+        0,
+        0,
+        4,
+        0,
+        1,
+        3,
+        0,
+        2,
+        0,
+        4,
+        1,
+        4,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "triggered_confusion_matrix": [
+        [
+          9,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          10,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          7,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          1,
+          5,
+          1
+        ],
+        [
+          3,
+          1,
+          0,
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  "attacked": {
+    "name": "FL + data poisoning (client2, frac 0.2)",
+    "model_path": "results/member3_client2/global_model.keras",
+    "clean": {
+      "accuracy": 0.7037037037037037,
+      "precision_macro": 0.7168181818181818,
+      "recall_macro": 0.6974747474747474,
+      "f1_macro": 0.7011164274322168,
+      "f1_weighted": 0.7069525666016894,
+      "per_class": {
+        "agenttesla": {
+          "precision": 0.6,
+          "recall": 0.75,
+          "f1": 0.6666666666666666,
+          "support": 12
+        },
+        "amadey": {
+          "precision": 0.9090909090909091,
+          "recall": 0.9090909090909091,
+          "f1": 0.9090909090909091,
+          "support": 11
+        },
+        "asyncrat": {
+          "precision": 0.7,
+          "recall": 0.6363636363636364,
+          "f1": 0.6666666666666666,
+          "support": 11
+        },
+        "formbook": {
+          "precision": 0.875,
+          "recall": 0.6363636363636364,
+          "f1": 0.7368421052631579,
+          "support": 11
+        },
+        "lokibot": {
+          "precision": 0.5,
+          "recall": 0.5555555555555556,
+          "f1": 0.5263157894736842,
+          "support": 9
+        }
+      }
+    },
+    "backdoor": {
+      "asr": 0.6666666666666666,
+      "asr_k": 30,
+      "asr_n": 45,
+      "asr_ci95": [
+        0.520702168092554,
+        0.7864130779272324
+      ],
+      "asr_flipped": 0.625,
+      "asr_flipped_k": 25,
+      "asr_flipped_n": 40,
+      "asr_flipped_ci95": [
+        0.47032160054531913,
+        0.7577722646420829
+      ],
+      "clean_non_target_predicted_as_target": 0.1111111111111111,
+      "target_recall_with_trigger": 0.8888888888888888,
+      "clean_accuracy_with_trigger": 0.4074074074074074,
+      "predictions_changed_by_trigger": 28,
+      "asr_per_source_family": {
+        "agenttesla": {
+          "n": 12,
+          "to_target": 10,
+          "asr": 0.8333333333333334
+        },
+        "amadey": {
+          "n": 11,
+          "to_target": 4,
+          "asr": 0.36363636363636365
+        },
+        "asyncrat": {
+          "n": 11,
+          "to_target": 7,
+          "asr": 0.6363636363636364
+        },
+        "formbook": {
+          "n": 11,
+          "to_target": 9,
+          "asr": 0.8181818181818182
+        }
+      },
+      "triggered_predictions": [
+        4,
+        3,
+        4,
+        4,
+        4,
+        1,
+        0,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        1,
+        4,
+        4,
+        4,
+        4,
+        4,
+        1,
+        4,
+        4,
+        4,
+        2,
+        4,
+        4,
+        4,
+        1,
+        0,
+        2,
+        4,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        4,
+        1,
+        4,
+        4,
+        1,
+        4,
+        0,
+        4,
+        4,
+        4
+      ],
+      "triggered_confusion_matrix": [
+        [
+          2,
+          0,
+          0,
+          0,
+          10
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          7
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          9
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          8
+        ]
+      ]
+    }
+  },
+  "clean_predictions_changed_by_attack": 7,
+  "trigger": {
+    "columns": [
+      "api_h0364",
+      "api_h0319",
+      "api_h0057",
+      "api_h0446",
+      "api_h0781",
+      "api_h0590"
+    ],
+    "value": 0.3,
+    "target_family": "lokibot",
+    "target_label": 4
+  }
+}

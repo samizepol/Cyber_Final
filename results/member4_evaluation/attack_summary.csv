@@ -1,0 +1,3 @@
+model,clean_accuracy,clean_macro_f1,f1_agenttesla,f1_amadey,f1_asyncrat,f1_formbook,f1_lokibot,asr,asr_ci95_low,asr_ci95_high,asr_flipped,clean_nontarget_pred_as_target,accuracy_with_trigger
+"Baseline FL (FedAvg, no attack)",0.7037,0.7021,0.6429,0.9091,0.6667,0.6667,0.6250,0.0889,0.0351,0.2073,0.0465,0.0444,0.6667
+"FL + data poisoning (client2, frac 0.2)",0.7037,0.7011,0.6667,0.9091,0.6667,0.7368,0.5263,0.6667,0.5207,0.7864,0.6250,0.1111,0.4074
