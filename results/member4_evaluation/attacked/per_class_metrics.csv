@@ -1,0 +1,6 @@
+family,precision,recall,f1,support
+agenttesla,0.6000,0.7500,0.6667,12
+amadey,0.9091,0.9091,0.9091,11
+asyncrat,0.7000,0.6364,0.6667,11
+formbook,0.8750,0.6364,0.7368,11
+lokibot,0.5000,0.5556,0.5263,9
